@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>to do list</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>To Do List</h1>
+    <button onclick="modal.showModal()" id="addTaskButton">➕ &nbsp; افزودن تسک</button>
+     
+    <dialog id="taskModal">
+        <h2 id="modalTitle">افزودن تسک جدید</h2>
+        <form method="dialog">
+            <input id="taskTitle" type="text" placeholder="تسک جدید را وارد کنید">
+            <input id="taskText" type="text" placeholder="توضیحات تسک را وارد کنید">
+            <input id="taskDate" type="date" placeholder="تاریخ انجام تسک را وارد کنید">
+        </form>
+        <menu>
+            <button id="saveButton">ذخیره</button>
+            <button id="cancelButton">انصراف</button>
+        </menu>
+    </dialog>
+    <ul id="tasklist"></ul>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
